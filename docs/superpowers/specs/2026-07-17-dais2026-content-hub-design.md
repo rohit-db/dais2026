@@ -30,17 +30,23 @@ Top-level folders mirror those layers; products nest inside. A connective
 narrative thread — **unified context / Genie Ontology** — ties the layers
 together and lives in `narrative/`.
 
-| Platform layer | Folder | Products it holds |
+| Platform layer | Folder | Products it holds (DAIS 2026 naming) |
 |---|---|---|
-| Agentic Apps | `agentic-apps/` | AI/BI, Apps, Lakewatch, CustomerLake |
-| Agentic Work / Dev | `agentic-work/` | Genie, Agent Bricks, Omnigent |
-| Unified Governance | `governance/` | Unity Catalog, Unity AI Gateway |
-| Agentic Data | `agentic-data/` | Lakeflow, Lakehouse, Lakebase |
-| Open Infrastructure | `open-infra/` | Delta Lake, Iceberg, Any Cloud/Model/Data |
+| Agentic Apps | `agentic-apps/` | AI/BI, Databricks Apps (App Spaces, Genie App Builder, Serverless Micro Apps), Lakewatch, CustomerLake |
+| Agentic Work / Dev | `agentic-work/` | Genie (One, Agents, Code, ZeroOps, App Builder) + Genie Ontology, Agent Bricks (Memory, Sandbox, AI Runtime), Omnigent |
+| Unified Governance | `governance/` | Unity Catalog (Global UC, Governance Hub, Glossaries, Domains, Metrics), Unity AI Gateway |
+| Agentic Data | `agentic-data/` | Lakeflow, Lakehouse (+ Lakehouse//RT), Lakebase, LTAP |
+| Open Infrastructure | `open-infra/` | Delta Lake, Iceberg, OpenSharing, Any Cloud/Model/Data |
 | Cross-cutting | `cross-cutting/` | AI Functions (SQL primitives used everywhere) |
 
 Structure is intentionally **flexible** — layers and products can be renamed or
 moved as the story evolves.
+
+**Authoritative naming.** Product names follow the DAIS 2026 "Launch Master"
+deck (renames: Databricks One→Genie One, Genie Spaces→Genie Agents,
+Assistant/DS/DE Agents→Genie Code, Autopilot→Genie ZeroOps, DBSQL→Lakehouse,
+AI Gateway→Unity AI Gateway, Delta Sharing→OpenSharing). Full announcement
+reference and citations live in `narrative/dais-2026-announcements.md`.
 
 ## Repository Structure
 
@@ -91,6 +97,9 @@ that content exists**:
   belongs there and linking up to `narrative/`.
 - `narrative/README.md` — the Context/Control/Cost/Choice story and the
   unified-context (Genie Ontology) spine.
+- `narrative/dais-2026-announcements.md` — the full announcement reference
+  (already written): every product, what's new, and blog citations, synthesized
+  from the "Launch Master" deck + blog research.
 - `shared/diagrams/` — the DAIS 2026 platform architecture image.
 - This design doc under `docs/superpowers/specs/`.
 
@@ -113,15 +122,24 @@ Rationale: avoid empty scaffolding; grow structure to fit real content.
 
 ## Current DAIS 2026 announcement landscape (context for content)
 
-From the Databricks blog (as of 2026-07-17), announcements map to layers:
+The complete, cited reference lives in `narrative/dais-2026-announcements.md`
+(compiled 2026-07-17 from the "Launch Master" deck + blog research). Headlines
+per layer:
 
-- **Agentic Apps:** CustomerLake (agentic CDP), Lakewatch (agentic security).
-- **Agentic Work:** Omnigent contextual policies; Genie One + Genie Ontology
-  (unified context).
-- **Governance:** Unity AI Gateway governing third-party models (e.g. Meta Spark
-  Muse 1.1).
-- **Agentic Data:** Lakebase → LTAP evolution.
-- **Open Infrastructure:** Apache Spark 4.2; Delta Lake / Iceberg.
+- **Agentic Apps:** CustomerLake (agentic CDP), Lakewatch (agentic SIEM),
+  Databricks Apps (App Spaces, Genie App Builder, Serverless Micro Apps).
+- **Agentic Work/Dev:** Genie Ontology (unified-context spine), Genie
+  One/Agents/Code/ZeroOps, Agent Bricks (Memory, Sandbox, AI Runtime), Omnigent
+  (OSS meta-harness + contextual policies).
+- **Governance:** Global UC, Governance Hub, Glossaries; Unity AI Gateway
+  (Model Provider Services, Contextual Service Policies, hard budget caps) —
+  governing Spark Muse, Inkling, Fable 5, GPT-5.5.
+- **Agentic Data:** LTAP (Lake Transactional/Analytical Processing),
+  Lakehouse//RT (Reyden engine), Lakebase (Cross-Cloud DR, Search, real-time
+  analytics), Lakeflow (100+ connectors, Zerobus Kafka API, RTM, Designer GA),
+  Apache Spark 4.2.
+- **Open Infrastructure:** Iceberg v3 GA (Managed/Foreign Iceberg), Delta
+  4.0/UniForm, OpenSharing, Any Cloud/Model/Data.
 
 ## Git & Remote
 
