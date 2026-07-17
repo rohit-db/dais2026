@@ -1,0 +1,27 @@
+# Databricks
+.databricks/
+.databricks-login.json
+*.dbc
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+*.egg-info/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+build/
+.next/
+*.log
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
