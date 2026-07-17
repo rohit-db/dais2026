@@ -40,12 +40,11 @@ their cost. See the [platform narrative](../narrative/) and the
 
 ## Product folders
 
-Created lazily as content lands. Each follows the repo's product template
-(`README.md` + `assets.md`, with `demo/`/`deck/`/`writeup/` added when they exist).
+Each follows the repo's product template (`README.md` + `assets.md`, with
+`demo/`/`deck/`/`writeup/` added when they exist).
 
-- [`unity-ai-gateway/`](unity-ai-gateway/) — **reference example** for the product-folder format (the newest, most agentic story).
-
-_Add `unity-catalog/` when it has content._
+- [`unity-catalog/`](unity-catalog/) — data + AI governance: access, semantics, lineage, Global UC, Managed Tables.
+- [`unity-ai-gateway/`](unity-ai-gateway/) — govern the entire AI estate (models, agents, cost); also the **reference example** for the product-folder format.
 
 ## Keynote & sessions
 

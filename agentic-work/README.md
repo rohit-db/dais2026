@@ -42,8 +42,8 @@ Created lazily as content lands. Each follows the repo's product template
 (`README.md` + `assets.md`, with `demo/`/`deck/`/`writeup/` added when they exist).
 
 - [`genie/`](genie/) — **reference example** for the product-folder format (the flagship).
-
-_Add `agent-bricks/`, `omnigent/` when they have content._
+- [`agent-bricks/`](agent-bricks/) — Build / Deploy / Optimize / Govern agents; auto eval + judges + optimization, Agent Memory / Sandbox / AI Runtime.
+- [`omnigent/`](omnigent/) — open OSS meta-harness (Apache 2.0); Runner + Server, Contextual Policies enforced at the harness layer.
 
 ## Keynote & sessions
 

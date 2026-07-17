@@ -24,5 +24,6 @@ Created lazily as content lands. Each follows the repo's product template
 (`README.md` + `assets.md`, with `demo/`/`deck/`/`writeup/` added when they exist).
 
 - [`lakebase/`](lakebase/) — **reference example** for the product-folder format.
-
-_Add `lakeflow/`, `lakehouse/`, `ltap/` when they have content._
+- [`lakeflow/`](lakeflow/) — Ingest · Streaming · ETL.
+- [`lakehouse/`](lakehouse/) — SQL Data Warehousing (fka DBSQL) + Lakehouse//RT.
+- [`ltap/`](ltap/) — Lake Transactional/Analytical Processing.

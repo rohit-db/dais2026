@@ -21,12 +21,13 @@ and the [full announcement reference](../narrative/dais-2026-announcements.md).
 
 ## Product folders
 
-Created lazily as content lands. Each follows the repo's product template
-(`README.md` + `assets.md`, with `demo/`/`deck/`/`writeup/` added when they exist).
+Each follows the repo's product template (`README.md` + `assets.md`, with
+`demo/`/`deck/`/`writeup/` added when they exist).
 
-- [`customerlake/`](customerlake/) — **reference example** for the product-folder format.
-
-_Add `aibi/`, `databricks-apps/`, `lakewatch/` when they have content._
+- [`ai-bi/`](ai-bi/) — AI/BI: Genie + AI/BI Dashboards as the consumer BI surface.
+- [`databricks-apps/`](databricks-apps/) — Databricks Apps: governed vibe coding (Genie App Builder, App Spaces, Serverless Micro Apps, AppKit).
+- [`lakewatch/`](lakewatch/) — Lakewatch: open agentic SIEM (Detection-as-Code, ~80% cost cut).
+- [`customerlake/`](customerlake/) — CustomerLake: agentic CDP embedded in the lakehouse; also the **reference example** for the product-folder format.
 
 ## Keynote & sessions
 

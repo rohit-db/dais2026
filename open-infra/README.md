@@ -23,12 +23,16 @@ Everything above this layer inherits that openness. See the
 
 ## Product folders
 
-Created lazily as content lands. Each follows the repo's product template
-(`README.md` + `assets.md`, with `demo/`/`deck/`/`writeup/` added when they exist).
+Each follows the repo's product template (`README.md` + `assets.md`, with
+`demo/`/`deck/`/`writeup/` added when they exist).
 
-- [`iceberg/`](iceberg/) — **reference example** for the product-folder format.
+- [`delta-lake/`](delta-lake/) — Delta Lake: open table format + UniForm (read-as-Iceberg).
+- [`iceberg/`](iceberg/) — Apache Iceberg: UC as production Iceberg catalog. **Reference example** for the product-folder format.
+- [`opensharing/`](opensharing/) — OpenSharing: open sharing protocol (fka Delta Sharing).
 
-_Add `delta-lake/`, `opensharing/` when they have content._
+The **Any Cloud / Any Model / Any Data** headline is a cross-cutting *Choice* theme rather
+than a product, so it has no folder — it's described in the products table above and in the
+[announcement reference](../narrative/dais-2026-announcements.md).
 
 ## Keynote & sessions
 
